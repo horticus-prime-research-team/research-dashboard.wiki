@@ -1,4 +1,3 @@
-* What is your Git flow? 
 * Master branch represents production ready code.
 * All feature tasks will be individually branched off of dev
 * The dev branch represents working development environment
